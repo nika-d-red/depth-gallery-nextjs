@@ -57,7 +57,7 @@ const RULER = Array.from({ length: YEARS.length * DIVISIONS + 1 }, (_, k) => ({
 const FULL_SPEED = 3;
 
 /** The source of this site, open for anyone to read or fork. */
-const REPO_URL = 'https://github.com/captain-d-red/depth-gallery-nextjs';
+const REPO_URL = 'https://github.com/nika-d-red/depth-gallery-nextjs';
 
 /** The streaming site's sections. This build ships the films view, so each link returns home. */
 const SECTIONS = ['Home', 'Films', 'Series', 'New and Popular', 'My List'] as const;
