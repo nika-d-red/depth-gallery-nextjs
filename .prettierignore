@@ -5,3 +5,4 @@ public
 src/data/films.json
 test-results
 playwright-report
+graphify-out
