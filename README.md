@@ -52,5 +52,5 @@ tools/                    Playwright capture and preview-image scripts
 
 The code is released under the MIT License in `LICENSE`. Poster art belongs to the studios
 that released the films and appears here as a non-commercial design study, so it is not
-covered by that license and is not yours to reuse. The interface face is an Inter-derived
-subset under the SIL Open Font License, in `src/app/fonts/OFL.txt`.
+covered by that license and is not yours to reuse. The interface face is a subset of
+Inter under the SIL Open Font License, in `src/app/fonts/OFL.txt`.
